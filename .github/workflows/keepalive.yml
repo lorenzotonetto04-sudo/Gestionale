@@ -7,4 +7,4 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fsS "https://ldlsvcudulddivuoegdd.supabase.co/rest/v1/ping?select=id" -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkbHN2Y3VkdWxkZGl2dW9lZ2RkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQxNTExOTAsImV4cCI6MjEwOTcyNzE5MH0.8c " -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkbHN2Y3VkdWxkZGl2dW9lZ2RkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQxNTExOTAsImV4cCI6MjEwOTcyNzE5MH0.8c "
+      - run: curl -fsS "https://ldlsvcudulddivuoegdd.supabase.co/rest/v1/ping?select=id" -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkbHN2Y3VkdWxkZGl2dW9lZ2RkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQxNTExOTAsImV4cCI6MjEwOTcyNzE5MH0.8c" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkbHN2Y3VkdWxkZGl2dW9lZ2RkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQxNTExOTAsImV4cCI6MjEwOTcyNzE5MH0.8c"
